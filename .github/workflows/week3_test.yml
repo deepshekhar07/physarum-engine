@@ -1,4 +1,4 @@
-name: Week 2 Graphics Compilation Check
+name: Week 3 Steer Logic Compilation Check
 
 # Only trigger this robot when someone opens a Pull Request into the main branch
 on:
