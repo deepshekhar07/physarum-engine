@@ -8,7 +8,6 @@ sources, even through a maze loaded from an image.
 
 ![Physarum Engine demo](docs/demo.gif)
 
-▶ **[Watch the demo video](https://drive.google.com/file/d/1Hm6wNT6pz_vznRvpwl3ZpQ16LivtKZy4/view?usp=drive_link)**: agents finding paths between home and food.
 
 ## What it does
 
