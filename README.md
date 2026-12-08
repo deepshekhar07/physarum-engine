@@ -6,6 +6,8 @@ recreated the layout of the Tokyo rail network. This engine copies the idea with
 that leave pheromone trails, sense them, and steer, so they find their way between a home nest and food
 sources, even through a maze loaded from an image.
 
+![Physarum Engine demo](docs/demo.gif)
+
 ▶ **[Watch the demo video](https://drive.google.com/file/d/1Hm6wNT6pz_vznRvpwl3ZpQ16LivtKZy4/view?usp=drive_link)**: agents finding paths between home and food.
 
 ## What it does
