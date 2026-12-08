@@ -1,8 +1,10 @@
 # Physarum Engine
 
 A real-time slime-mould (*Physarum polycephalum*) simulation in C++17 and OpenGL.
-10,000 agents leave pheromone trails, sense them, and steer, so they find their way
-between a home nest and food sources, even through a maze loaded from an image.
+*Physarum* has no brain, yet it finds efficient networks between food sources; it famously
+recreated the layout of the Tokyo rail network. This engine copies the idea with 10,000 simple agents
+that leave pheromone trails, sense them, and steer, so they find their way between a home nest and food
+sources, even through a maze loaded from an image.
 
 ▶ **[Watch the demo video](https://drive.google.com/file/d/1Hm6wNT6pz_vznRvpwl3ZpQ16LivtKZy4/view?usp=drive_link)**: agents finding paths between home and food.
 
@@ -13,6 +15,7 @@ between a home nest and food sources, even through a maze loaded from an image.
 - **Two kinds of pheromone:** agents looking for food lay a **red** trail, and agents carrying food home lay a **green** one. Each kind follows the other's trail, so paths between home and food grow stronger.
 - **Food and home:** four food zones in the corners and a home zone in the centre. An agent that reaches food turns around and heads home, then goes back out again.
 - **Maze maps:** pass a 900×900 image on the command line. Dark pixels become walls, and agents treat walls as repelling.
+- **Data-oriented design:** all grids are flat 1D arrays (`y * WIDTH + x`), so memory is read in order and the cache is used well.
 - **Rendering:** the trail grid is uploaded as an RGB texture and drawn with a small GLSL shader.
 
 ## Build
@@ -69,6 +72,9 @@ Built step by step over four weeks. Each milestone is tagged:
 
 ## Acknowledgements
 
-Built as part of *The Physarum Engine* course. Based on the agent model in
+Built during **The Physarum Engine**, an ACA Summer Project 2026 run by the
+Association of Computing Activities (ACA), IIT Kanpur. Thanks to the project mentors.
+
+Based on the agent model in
 Jeff Jones, "Characteristics of pattern formation and evolution in approximations of Physarum transport networks" (2010).
 Uses [GLAD](https://github.com/Dav1dde/glad), [GLFW](https://www.glfw.org/) and [stb_image](https://github.com/nothings/stb).
